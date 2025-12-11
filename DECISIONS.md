@@ -439,12 +439,5 @@ FafsaApplication app = FafsaApplication.builder()
 
 ## Time Investment
 
-**Actual Time Spent:** ~2 hours
-
-**Breakdown:**
-
-- Architecture design: 20 minutes
-- Core implementation: 60 minutes
-- Testing: 30 minutes
-- Documentation: 10 minutes
+**Actual Time Spent:** 1 hour, 45 minutes
 

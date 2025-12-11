@@ -52,6 +52,7 @@ mvn test
 
 **Example Request:**
 
+**Linux/Mac (bash):**
 ```bash
 curl -X POST http://localhost:8080/api/v1/validate \
   -H "Content-Type: application/json" \
@@ -74,6 +75,24 @@ curl -X POST http://localhost:8080/api/v1/validate \
     },
     "stateOfResidence": "CA"
   }'
+```
+
+**Windows Command Prompt:**
+
+```cmd
+curl -X POST http://localhost:8080/api/v1/validate -H "Content-Type: application/json" -d "{\"studentInfo\":{\"firstName\":\"Jane\",\"lastName\":\"Smith\",\"ssn\":\"123456789\",\"dateOfBirth\":\"2003-05-15\"},\"dependencyStatus\":\"dependent\",\"maritalStatus\":\"single\",\"household\":{\"numberInHousehold\":4,\"numberInCollege\":1},\"income\":{\"studentIncome\":5000,\"parentIncome\":65000},\"stateOfResidence\":\"CA\"}"
+```
+
+**Windows PowerShell:**
+
+```powershell
+Invoke-RestMethod -Method Post -Uri "http://localhost:8080/api/v1/validate" -ContentType "application/json" -Body '{"studentInfo":{"firstName":"Jane","lastName":"Smith","ssn":"123456789","dateOfBirth":"2003-05-15"},"dependencyStatus":"dependent","maritalStatus":"single","household":{"numberInHousehold":4,"numberInCollege":1},"income":{"studentIncome":5000,"parentIncome":65000},"stateOfResidence":"CA"}'
+```
+
+**Or use curl.exe in PowerShell:**
+
+```powershell
+curl.exe -X POST http://localhost:8080/api/v1/validate -H "Content-Type: application/json" -d "{\"studentInfo\":{\"firstName\":\"Jane\",\"lastName\":\"Smith\",\"ssn\":\"123456789\",\"dateOfBirth\":\"2003-05-15\"},\"dependencyStatus\":\"dependent\",\"maritalStatus\":\"single\",\"household\":{\"numberInHousehold\":4,\"numberInCollege\":1},\"income\":{\"studentIncome\":5000,\"parentIncome\":65000},\"stateOfResidence\":\"CA\"}"
 ```
 
 **Example Response (Valid Application):**
